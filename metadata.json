@@ -1,0 +1,6 @@
+{
+  "name": "FluentDraft — WinUI 3 Desktop Wireframe Studio",
+  "description": "Client-side drag-and-drop UI mockup and wireframing studio for designing native Windows 11 (WinUI 3 / Fluent 2) desktop applications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
